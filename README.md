@@ -18,9 +18,13 @@ Tech Stack
 • API: OpenWeatherMap Current Weather & Geocoding APIs
 
 Project Structure
+Weather-WebApp/
+├── weather.html      # Main HTML structure
+├── weather.css         # Styling and responsive card layout
+├── weather.js        # API fetching and DOM manipulation logic
+├── config.js         # Local API key configuration (ignored by Git)
+└── .gitignore        # Excludes config.js from version control
 
-Show Code
-Download diagram SVG
 
 Getting Started
 
